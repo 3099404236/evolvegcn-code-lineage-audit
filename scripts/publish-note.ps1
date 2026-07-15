@@ -166,7 +166,11 @@ try {
   Wait-LatestRun $repoSlug
 
   if (-not $SkipHomepage) {
-    $homepagePath = [System.IO.Path]::GetFullPath((Join-Path $repoRoot $HomepageRepo))
+    $homepagePath = if ([System.IO.Path]::IsPathRooted($HomepageRepo)) {
+      [System.IO.Path]::GetFullPath($HomepageRepo)
+    } else {
+      [System.IO.Path]::GetFullPath((Join-Path $repoRoot $HomepageRepo))
+    }
     & (Join-Path $PSScriptRoot "sync-homepage-project.ps1") `
       -HomepageRepo $homepagePath `
       -SourcePdf (Join-Path $repoRoot "paper\main.pdf") `
