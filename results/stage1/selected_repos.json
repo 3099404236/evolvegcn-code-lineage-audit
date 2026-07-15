@@ -1,0 +1,34 @@
+{
+  "target_paper": "EvolveGCN: Evolving Graph Convolutional Networks for Dynamic Graphs",
+  "selection_note": "Three predecessor codebases selected from explicit method usage and the Compared Methods section; DynamicGEM covers both DynGEM and dyngraph2vec.",
+  "repositories": [
+    {
+      "name": "evolvegcn",
+      "role": "TARGET",
+      "paper": "EvolveGCN: Evolving Graph Convolutional Networks for Dynamic Graphs",
+      "url": "https://github.com/IBM/EvolveGCN.git",
+      "cutoff": "2019-11-19T00:00:00Z"
+    },
+    {
+      "name": "gcn",
+      "role": "USES",
+      "paper": "Semi-Supervised Classification with Graph Convolutional Networks",
+      "url": "https://github.com/tkipf/gcn.git",
+      "cutoff": "2017-01-01T00:00:00Z"
+    },
+    {
+      "name": "gcrn_code",
+      "role": "THIRD_PARTY_GCRN_REIMPLEMENTATION",
+      "paper": "Structured Sequence Modeling with Graph Convolutional Recurrent Networks",
+      "url": "https://github.com/Zhangyang823/gconvRNN.git",
+      "cutoff": "2017-01-01T00:00:00Z"
+    },
+    {
+      "name": "dynamicgem",
+      "role": "COMPARES_WITH",
+      "paper": "DynGEM and dyngraph2vec",
+      "url": "https://github.com/palash1992/DynamicGEM.git",
+      "cutoff": "2019-07-01T00:00:00Z"
+    }
+  ]
+}

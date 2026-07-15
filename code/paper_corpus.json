@@ -1,0 +1,41 @@
+{
+  "papers": [
+    {
+      "slug": "evolvegcn",
+      "title": "EvolveGCN: Evolving Graph Convolutional Networks for Dynamic Graphs",
+      "arxiv_id": "1902.10191v3",
+      "url": "https://arxiv.org/pdf/1902.10191v3",
+      "codebase": "evolvegcn",
+      "local_pdf": "1902.10191v3.pdf",
+      "existing_markdown": "outputs/1902.10191v3/mineru/full.md"
+    },
+    {
+      "slug": "gcn",
+      "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+      "arxiv_id": "1609.02907",
+      "url": "https://arxiv.org/pdf/1609.02907.pdf",
+      "codebase": "gcn"
+    },
+    {
+      "slug": "gcrn",
+      "title": "Structured Sequence Modeling with Graph Convolutional Recurrent Networks",
+      "arxiv_id": "1612.07659",
+      "url": "https://arxiv.org/pdf/1612.07659.pdf",
+      "codebase": "gcrn_code"
+    },
+    {
+      "slug": "dyngem",
+      "title": "DynGEM: Deep Embedding Method for Dynamic Graphs",
+      "arxiv_id": "1805.11273",
+      "url": "https://arxiv.org/pdf/1805.11273.pdf",
+      "codebase": "dynamicgem"
+    },
+    {
+      "slug": "dyngraph2vec",
+      "title": "dyngraph2vec: Capturing Network Dynamics using Dynamic Graph Representation Learning",
+      "arxiv_id": "1809.02657",
+      "url": "https://arxiv.org/pdf/1809.02657.pdf",
+      "codebase": "dynamicgem"
+    }
+  ]
+}

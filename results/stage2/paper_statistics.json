@@ -1,0 +1,317 @@
+{
+  "evolvegcn": {
+    "body_paragraphs": 57,
+    "body_words": 4319,
+    "core_paragraphs": 15,
+    "core_words": 941,
+    "core_paragraph_pct": "26.3%",
+    "core_word_pct": "21.8%",
+    "relation": {
+      "DIRECT_CODE": {
+        "paragraphs": 16,
+        "words": 1188,
+        "paragraph_pct": "28.1%",
+        "word_pct": "27.5%"
+      },
+      "IMPLEMENTATION_SUPPORT": {
+        "paragraphs": 23,
+        "words": 970,
+        "paragraph_pct": "40.4%",
+        "word_pct": "22.5%"
+      },
+      "CODE_RATIONALE": {
+        "paragraphs": 5,
+        "words": 560,
+        "paragraph_pct": "8.8%",
+        "word_pct": "13.0%"
+      },
+      "NO_CODE": {
+        "paragraphs": 13,
+        "words": 1601,
+        "paragraph_pct": "22.8%",
+        "word_pct": "37.1%"
+      }
+    },
+    "non_code_purpose": {
+      "RELATED_WORK": {
+        "paragraphs": 5,
+        "words": 677
+      },
+      "RESULTS": {
+        "paragraphs": 4,
+        "words": 350
+      },
+      "MOTIVATION": {
+        "paragraphs": 3,
+        "words": 425
+      },
+      "CONCLUSION": {
+        "paragraphs": 1,
+        "words": 149
+      }
+    },
+    "structural_units": {
+      "PROSE": 94,
+      "FIGURE": 4,
+      "EQUATION": 9,
+      "CAPTION": 4,
+      "ALGORITHM": 14,
+      "TABLE": 2
+    }
+  },
+  "gcn": {
+    "body_paragraphs": 62,
+    "body_words": 4984,
+    "core_paragraphs": 10,
+    "core_words": 854,
+    "core_paragraph_pct": "16.1%",
+    "core_word_pct": "17.1%",
+    "relation": {
+      "DIRECT_CODE": {
+        "paragraphs": 11,
+        "words": 956,
+        "paragraph_pct": "17.7%",
+        "word_pct": "19.2%"
+      },
+      "IMPLEMENTATION_SUPPORT": {
+        "paragraphs": 14,
+        "words": 1135,
+        "paragraph_pct": "22.6%",
+        "word_pct": "22.8%"
+      },
+      "CODE_RATIONALE": {
+        "paragraphs": 16,
+        "words": 1237,
+        "paragraph_pct": "25.8%",
+        "word_pct": "24.8%"
+      },
+      "NO_CODE": {
+        "paragraphs": 21,
+        "words": 1656,
+        "paragraph_pct": "33.9%",
+        "word_pct": "33.2%"
+      }
+    },
+    "non_code_purpose": {
+      "RELATED_WORK": {
+        "paragraphs": 6,
+        "words": 502
+      },
+      "RESULTS": {
+        "paragraphs": 5,
+        "words": 399
+      },
+      "LIMITATION": {
+        "paragraphs": 5,
+        "words": 279
+      },
+      "MOTIVATION": {
+        "paragraphs": 2,
+        "words": 213
+      },
+      "DISCUSSION": {
+        "paragraphs": 2,
+        "words": 182
+      },
+      "CONCLUSION": {
+        "paragraphs": 1,
+        "words": 81
+      }
+    },
+    "structural_units": {
+      "PROSE": 97,
+      "EQUATION": 14,
+      "FIGURE": 14,
+      "CAPTION": 5,
+      "TABLE": 3,
+      "ALGORITHM": 1
+    }
+  },
+  "gcrn": {
+    "body_paragraphs": 30,
+    "body_words": 3628,
+    "core_paragraphs": 7,
+    "core_words": 488,
+    "core_paragraph_pct": "23.3%",
+    "core_word_pct": "13.5%",
+    "relation": {
+      "DIRECT_CODE": {
+        "paragraphs": 7,
+        "words": 488,
+        "paragraph_pct": "23.3%",
+        "word_pct": "13.5%"
+      },
+      "IMPLEMENTATION_SUPPORT": {
+        "paragraphs": 6,
+        "words": 642,
+        "paragraph_pct": "20.0%",
+        "word_pct": "17.7%"
+      },
+      "CODE_RATIONALE": {
+        "paragraphs": 7,
+        "words": 1286,
+        "paragraph_pct": "23.3%",
+        "word_pct": "35.4%"
+      },
+      "NO_CODE": {
+        "paragraphs": 10,
+        "words": 1212,
+        "paragraph_pct": "33.3%",
+        "word_pct": "33.4%"
+      }
+    },
+    "non_code_purpose": {
+      "MOTIVATION": {
+        "paragraphs": 4,
+        "words": 405
+      },
+      "RELATED_WORK": {
+        "paragraphs": 4,
+        "words": 525
+      },
+      "CONCLUSION": {
+        "paragraphs": 2,
+        "words": 282
+      }
+    },
+    "structural_units": {
+      "PROSE": 60,
+      "FIGURE": 8,
+      "EQUATION": 11,
+      "TABLE": 2,
+      "CAPTION": 6
+    }
+  },
+  "dyngem": {
+    "body_paragraphs": 56,
+    "body_words": 4595,
+    "core_paragraphs": 10,
+    "core_words": 1015,
+    "core_paragraph_pct": "17.9%",
+    "core_word_pct": "22.1%",
+    "relation": {
+      "DIRECT_CODE": {
+        "paragraphs": 12,
+        "words": 1216,
+        "paragraph_pct": "21.4%",
+        "word_pct": "26.5%"
+      },
+      "IMPLEMENTATION_SUPPORT": {
+        "paragraphs": 11,
+        "words": 579,
+        "paragraph_pct": "19.6%",
+        "word_pct": "12.6%"
+      },
+      "CODE_RATIONALE": {
+        "paragraphs": 11,
+        "words": 914,
+        "paragraph_pct": "19.6%",
+        "word_pct": "19.9%"
+      },
+      "NO_CODE": {
+        "paragraphs": 22,
+        "words": 1886,
+        "paragraph_pct": "39.3%",
+        "word_pct": "41.0%"
+      }
+    },
+    "non_code_purpose": {
+      "RESULTS": {
+        "paragraphs": 11,
+        "words": 1021
+      },
+      "MOTIVATION": {
+        "paragraphs": 9,
+        "words": 659
+      },
+      "CONCLUSION": {
+        "paragraphs": 2,
+        "words": 206
+      }
+    },
+    "structural_units": {
+      "PROSE": 86,
+      "LIST_ITEM": 4,
+      "EQUATION": 5,
+      "TABLE": 7,
+      "CAPTION": 8,
+      "FIGURE": 4,
+      "ALGORITHM": 1
+    }
+  },
+  "dyngraph2vec": {
+    "body_paragraphs": 69,
+    "body_words": 5625,
+    "core_paragraphs": 10,
+    "core_words": 899,
+    "core_paragraph_pct": "14.5%",
+    "core_word_pct": "16.0%",
+    "relation": {
+      "DIRECT_CODE": {
+        "paragraphs": 10,
+        "words": 899,
+        "paragraph_pct": "14.5%",
+        "word_pct": "16.0%"
+      },
+      "IMPLEMENTATION_SUPPORT": {
+        "paragraphs": 13,
+        "words": 812,
+        "paragraph_pct": "18.8%",
+        "word_pct": "14.4%"
+      },
+      "CODE_RATIONALE": {
+        "paragraphs": 10,
+        "words": 1192,
+        "paragraph_pct": "14.5%",
+        "word_pct": "21.2%"
+      },
+      "NO_CODE": {
+        "paragraphs": 36,
+        "words": 2722,
+        "paragraph_pct": "52.2%",
+        "word_pct": "48.4%"
+      }
+    },
+    "non_code_purpose": {
+      "RESULTS": {
+        "paragraphs": 15,
+        "words": 1288
+      },
+      "RELATED_WORK": {
+        "paragraphs": 7,
+        "words": 603
+      },
+      "DISCUSSION": {
+        "paragraphs": 4,
+        "words": 223
+      },
+      "LIMITATION": {
+        "paragraphs": 4,
+        "words": 153
+      },
+      "MOTIVATION": {
+        "paragraphs": 3,
+        "words": 304
+      },
+      "CONTRIBUTION": {
+        "paragraphs": 2,
+        "words": 34
+      },
+      "CONCLUSION": {
+        "paragraphs": 1,
+        "words": 117
+      }
+    },
+    "structural_units": {
+      "PROSE": 113,
+      "METADATA": 1,
+      "FIGURE": 11,
+      "ALGORITHM": 1,
+      "EQUATION": 15,
+      "CAPTION": 2,
+      "TABLE": 2,
+      "LIST_ITEM": 5,
+      "TABLE_NOTE": 1
+    }
+  }
+}

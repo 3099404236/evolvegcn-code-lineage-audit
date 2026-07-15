@@ -1,0 +1,12 @@
+{
+  "papers": 5,
+  "body_paragraphs": 274,
+  "body_words": 23151,
+  "unique_code_references": 43,
+  "code_reference_issues": [],
+  "all_code_references_resolved": true,
+  "all_body_paragraphs_have_meaning": true,
+  "all_code_mapped_paragraphs_have_references": true,
+  "relation_totals_consistent": true,
+  "source_files_present": true
+}

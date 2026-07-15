@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research note, please cite it using the metadata below."
+title: "EvolveGCN 论文谱系、代码增量与文本对应审计"
+authors:
+  - family-names: "Zeng"
+    given-names: "Junxiang"
+date-released: "2026-07-15"
+license: "CC-BY-4.0"
+version: "2.0"
+url: "https://github.com/3099404236/evolvegcn-code-lineage-audit"
+
